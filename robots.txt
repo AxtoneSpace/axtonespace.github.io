@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://axtonespace.github.io/sitemap.xml
