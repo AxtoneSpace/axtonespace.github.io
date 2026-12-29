@@ -1,6 +1,6 @@
 # AxtoneSpace — Data Pipelines & Lead-Gen Tools
 
-Official landing page for **[AxtoneSpace](https://axtonespace.github.io/AxtoneSpace-axtonespace.github.io/)** — fast, affordable B2B lead generation and Southeast Asia marketplace data pipelines on Apify Store.
+Official landing page for **[AxtoneSpace](https://axtonespace.github.io/)** — fast, affordable B2B lead generation and Southeast Asia marketplace data pipelines on Apify Store.
 
 ## Live Products
 
@@ -12,7 +12,7 @@ Official landing page for **[AxtoneSpace](https://axtonespace.github.io/AxtoneSp
 
 ## Links
 
-- Website: https://axtonespace.github.io/AxtoneSpace-axtonespace.github.io/
+- Website: https://axtonespace.github.io/
 - Apify Store: https://apify.com/axtonespace
 - Dev.to Guide: https://dev.to/anggasayogo/how-to-extract-emails-whatsapp-tech-stack-from-any-website-for-0501k-zero-proxy-including-4hpf
 - Free n8n Workflow JSON: `./n8n-workflow.json`
