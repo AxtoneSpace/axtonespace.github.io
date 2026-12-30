@@ -4,11 +4,11 @@ Official landing page for **[AxtoneSpace](https://axtonespace.github.io/)** — 
 
 ## Live Products
 
-- **[Website Email, Phone, WhatsApp & Social Finder](https://apify.com/axtonespace/website-contact-email-extractor)** (`$0.50 / 1,000` domains, zero proxy, decodes Cloudflare `data-cfemail`)
-- **[Tokopedia Scraper](https://apify.com/axtonespace/tokopedia-sea-scraper)** (`$2 / 1k`, GraphQL-first)
-- **[Shopee Scraper](https://apify.com/axtonespace/shopee-sea-scraper)** (`$2 / 1k`, API v4 + FX)
-- **[Carousell Scraper](https://apify.com/axtonespace/carousell-sea-scraper)** (`$2 / 1k`, Internal API)
-- **[PropertyGuru Scraper](https://apify.com/axtonespace/propertyguru-sea-scraper)** (`$3 / 1k`, JSON-LD + PSF/sqm)
+- **[Website Email, Phone, WhatsApp & Social Finder](https://apify.com/axtonespace/website-contact-email-extractor)** (`$0.25 / 1,000` domains, zero proxy, decodes Cloudflare `data-cfemail`)
+- **[Tokopedia Scraper](https://apify.com/axtonespace/tokopedia-sea-scraper)** (`$0.80 / 1k`, GraphQL-first)
+- **[Shopee Scraper](https://apify.com/axtonespace/shopee-sea-scraper)** (`$0.80 / 1k`, API v4 + FX)
+- **[Carousell Scraper](https://apify.com/axtonespace/carousell-sea-scraper)** (`$0.80 / 1k`, Internal API)
+- **[PropertyGuru Scraper](https://apify.com/axtonespace/propertyguru-sea-scraper)** (`$1 / 1k`, JSON-LD + PSF/sqm)
 
 ## Links
 
