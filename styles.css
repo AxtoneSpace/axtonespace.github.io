@@ -451,7 +451,7 @@ code {
 .card-meta {
   margin-top: 16px;
   font-size: 0.78rem;
-  color: #64748b;
+  color: #94a3b8;
   font-weight: 600;
 }
 
@@ -619,6 +619,8 @@ code {
 
 .footer-brand a {
   color: #6ee7b7;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .footer-links {
@@ -638,7 +640,7 @@ code {
   margin-top: 28px;
   padding-top: 20px;
   border-top: 1px solid rgba(148, 163, 184, 0.1);
-  color: #64748b;
+  color: #94a3b8;
   font-size: 0.82rem;
 }
 
@@ -878,7 +880,7 @@ code {
 }
 
 .form-control::placeholder {
-  color: #64748b;
+  color: #94a3b8;
 }
 
 .form-control:focus {
