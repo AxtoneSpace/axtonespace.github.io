@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>10-Second Shopee Cookie Setup Guide — AxtoneSpace</title>
+  <meta name="description" content="Step-by-step guide to export Shopee cookies locally (ID, SG, MY, TH, VN, PH) for AxtoneSpace Shopee Scraper on Apify using our 1-click Chrome/Edge/Brave helper, Cookie-Editor, or 1-line Cookie header." />
+  <link rel="canonical" href="https://axtonespace.github.io/shopee-cookies.html" />
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="10-Second Shopee Cookie Setup Guide — AxtoneSpace" />
+  <meta property="og:description" content="Download the 100% local AxtoneSpace Shopee Cookie Helper extension and copy your Shopee session cookies in 1 click (ID, SG, MY, TH, VN, PH)." />
+  <meta property="og:url" content="https://axtonespace.github.io/shopee-cookies.html" />
+  <meta property="og:image" content="https://axtonespace.github.io/assets/og-banner.png" />
+
+  <link rel="stylesheet" href="./styles.css" />
+  <style>
+    .guide-hero {
+      padding: 64px 0 36px;
+    }
+    .guide-hero h1 {
+      font-size: clamp(2rem, 4vw, 2.9rem);
+      line-height: 1.15;
+      margin: 16px 0 14px;
+    }
+    .guide-hero p.hero-sub {
+      max-width: 720px;
+    }
+    .methods-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      margin-top: 28px;
+    }
+    .method-card {
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 16px;
+      padding: 26px;
+    }
+    .method-card.recommended {
+      border-color: rgba(249, 115, 22, 0.55);
+      box-shadow: 0 0 0 1px rgba(249, 115, 22, 0.18), 0 18px 40px rgba(0, 0, 0, 0.28);
+    }
+    .method-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .method-head h2 {
+      font-size: 1.35rem;
+      margin: 0;
+    }
+    .method-badge {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(249, 115, 22, 0.18);
+      color: #fdba74;
+      border: 1px solid rgba(249, 115, 22, 0.45);
+    }
+    .method-badge.alt {
+      background: rgba(148, 163, 184, 0.14);
+      color: #cbd5e1;
+      border-color: rgba(148, 163, 184, 0.35);
+    }
+    .step-list {
+      margin: 14px 0 0;
+      padding-left: 0;
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+    }
+    .step-item {
+      background: rgba(2, 6, 23, 0.55);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      background: #f97316;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+    .step-item strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 0.96rem;
+    }
+    .step-item p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #cbd5e1;
+      line-height: 1.5;
+    }
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 22px;
+    }
+    .faq-card {
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .faq-card h3 {
+      font-size: 1rem;
+      margin: 0 0 6px;
+    }
+    .faq-card p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #cbd5e1;
+      line-height: 1.55;
+    }
+    .country-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+    .country-pill {
+      font-size: 0.82rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(30, 41, 59, 0.8);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      color: #e2e8f0;
+    }
+    .inline-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <img src="./assets/favicon.png" alt="AxtoneSpace logo" class="brand-logo" />
+        <span>AxtoneSpace</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="./index.html">Home</a>
+        <a href="#method-helper">Cookie Helper</a>
+        <a href="#method-editor">Cookie-Editor</a>
+        <a href="#method-header">No Extension</a>
+        <a href="#faq">Privacy FAQ</a>
+      </nav>
+      <a class="btn btn-sm btn-primary" href="https://apify.com/axtonespace/shopee-sea-scraper" target="_blank" rel="noopener noreferrer">
+        Shopee Scraper &rarr;
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="guide-hero">
+      <div class="container">
+        <div class="pill">
+          <span class="pill-dot"></span>
+          100% Local &middot; Zero Passwords &middot; Supports ID, SG, MY, TH, VN &amp; PH
+        </div>
+        <h1>
+          Copy Your Shopee Cookies in
+          <span>10 Seconds</span>
+        </h1>
+        <p class="hero-sub">
+          Shopee blocks anonymous search requests on most regional domains (<code>is_logged_in=false</code>). Export your own logged-in browser session locally — no coding, no password sharing, and Apify encrypts your pasted cookies (<code>isSecret: true</code>).
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-lg btn-primary" href="./downloads/axtonespace-shopee-cookie-helper.zip" download="axtonespace-shopee-cookie-helper.zip">
+            Download Cookie Helper (.zip)
+          </a>
+          <a class="btn btn-lg btn-secondary" href="https://apify.com/axtonespace/shopee-sea-scraper" target="_blank" rel="noopener noreferrer">
+            Open Shopee Scraper on Apify &rarr;
+          </a>
+        </div>
+        <div class="country-pills" aria-label="Supported Shopee markets">
+          <span class="country-pill">ID &middot; shopee.co.id</span>
+          <span class="country-pill">SG &middot; shopee.sg</span>
+          <span class="country-pill">MY &middot; shopee.com.my</span>
+          <span class="country-pill">TH &middot; shopee.co.th</span>
+          <span class="country-pill">VN &middot; shopee.vn</span>
+          <span class="country-pill">PH &middot; shopee.ph</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container methods-stack">
+        <!-- Method 1 -->
+        <article class="method-card recommended" id="method-helper">
+          <div class="method-head">
+            <h2>Method 1: AxtoneSpace Shopee Cookie Helper (1-Click)</h2>
+            <span class="method-badge">Recommended &middot; Fastest</span>
+          </div>
+          <p class="muted">
+            Our tiny, open-source Manifest V3 extension for Chrome, Edge, and Brave. It reads cookies strictly from the 6 official Shopee domains and copies them locally to your clipboard — <strong>zero external servers or network requests</strong>.
+          </p>
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <strong>Download &amp; Unzip</strong>
+              <p>Download <code>axtonespace-shopee-cookie-helper.zip</code> and extract it to a folder on your computer.</p>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <strong>Enable Developer Mode</strong>
+              <p>Open <code>chrome://extensions</code> (or <code>edge://extensions</code> / <code>brave://extensions</code>) and toggle <strong>Developer mode</strong> ON in the top-right corner.</p>
+            </li>
+            <li class="step-item">
+              <span class="step-num">3</span>
+              <strong>Load Unpacked</strong>
+              <p>Click <strong>Load unpacked</strong> and select the extracted <code>axtonespace-shopee-cookie-helper</code> folder.</p>
+            </li>
+            <li class="step-item">
+              <span class="step-num">4</span>
+              <strong>Click &amp; Paste into Apify</strong>
+              <p>Open your logged-in Shopee tab (matching your target <code>country</code>), click the orange extension icon, hit <strong>Copy Cookies JSON</strong>, paste into Apify's <strong>Shopee Session Cookies</strong> field, and click <strong>Start</strong>.</p>
+            </li>
+          </ol>
+          <div class="inline-actions">
+            <a class="btn btn-sm btn-primary" href="./downloads/axtonespace-shopee-cookie-helper.zip" download="axtonespace-shopee-cookie-helper.zip">Download .zip (v1.0.0)</a>
+            <a class="btn btn-sm btn-secondary" href="https://apify.com/axtonespace/shopee-sea-scraper" target="_blank" rel="noopener noreferrer">Paste on Apify &rarr;</a>
+          </div>
+        </article>
+
+        <!-- Method 2 -->
+        <article class="method-card" id="method-editor">
+          <div class="method-head">
+            <h2>Method 2: Cookie-Editor (Chrome Web Store)</h2>
+            <span class="method-badge alt">No Developer Mode</span>
+          </div>
+          <p class="muted">
+            Prefer installing straight from the Chrome Web Store? Standard Cookie-Editor JSON exports work natively with our Actor.
+          </p>
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <strong>Install Cookie-Editor</strong>
+              <p>Install the free <a href="https://chromewebstore.google.com/detail/cookie-editor/hlkenndednhfkekhgcdicdfddnkalmdm" target="_blank" rel="noopener noreferrer">Cookie-Editor extension</a> on Chrome, Edge, or Brave.</p>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <strong>Open Logged-In Shopee</strong>
+              <p>Visit your target Shopee site (e.g., <code>shopee.co.id</code> or <code>shopee.sg</code>) and make sure you are signed in.</p>
+            </li>
+            <li class="step-item">
+              <span class="step-num">3</span>
+              <strong>Export JSON &amp; Paste</strong>
+              <p>Click <strong>Cookie-Editor &rarr; Export &rarr; Export as JSON</strong>, paste into <strong>Shopee Session Cookies</strong> on Apify, and click <strong>Start</strong>.</p>
+            </li>
+          </ol>
+        </article>
+
+        <!-- Method 3 -->
+        <article class="method-card" id="method-header">
+          <div class="method-head">
+            <h2>Method 3: No Extension Needed (1-Line Header)</h2>
+            <span class="method-badge alt">DevTools Copy</span>
+          </div>
+          <p class="muted">
+            Don't want to install any extension? Our Actor also accepts a single-line raw <code>Cookie:</code> header string.
+          </p>
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <strong>Open DevTools Network Tab</strong>
+              <p>On your logged-in Shopee tab, press <code>F12</code> (or <code>Cmd+Option+I</code>), switch to <strong>Network</strong>, and refresh the page.</p>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <strong>Copy the Cookie Header</strong>
+              <p>Click any request to <code>shopee.*</code> &rarr; <strong>Headers &rarr; Request Headers</strong> &rarr; copy the full value of <code>Cookie:</code>.</p>
+            </li>
+            <li class="step-item">
+              <span class="step-num">3</span>
+              <strong>Paste into Cookie Header</strong>
+              <p>Paste that single line into <strong>OR Shopee Cookie Header (1-Line Paste)</strong> on Apify and click <strong>Start</strong>.</p>
+            </li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Privacy &amp; Security</span>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-grid">
+          <div class="faq-card">
+            <h3>Does the extension send my cookies anywhere?</h3>
+            <p>Never. It has zero external servers, zero analytics, and zero network requests. It only uses <code>cookies</code> and <code>activeTab</code> on the 6 official <code>*.shopee.*</code> domains to copy text to your clipboard.</p>
+          </div>
+          <div class="faq-card">
+            <h3>Are my cookies encrypted on Apify?</h3>
+            <p>Yes. Both <code>cookies</code> and <code>cookieHeader</code> use Apify's encrypted secret storage (<code>isSecret: true</code>) and are never written to logs or datasets.</p>
+          </div>
+          <div class="faq-card">
+            <h3>Why do I see "cookies may be expired or mismatched"?</h3>
+            <p>Make sure the Shopee tab country matches your Actor <code>country</code> input (e.g., use <code>shopee.sg</code> cookies when scraping <code>SG</code>, or <code>shopee.co.id</code> for <code>ID</code>), and re-export after signing in again if your session expired.</p>
+          </div>
+          <div class="faq-card">
+            <h3>Do you ever ask for my Shopee password?</h3>
+            <p>No. You log in directly inside your own browser, avoiding cloud login OTPs and keeping your password 100% private.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand">
+          <img src="./assets/favicon.png" alt="AxtoneSpace logo" class="brand-logo" />
+          <span>AxtoneSpace</span>
+        </div>
+        <p>Questions or custom data requests? Contact <a href="mailto:axtonespace@gmail.com">axtonespace@gmail.com</a>.</p>
+      </div>
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="https://apify.com/axtonespace/shopee-sea-scraper" target="_blank" rel="noopener noreferrer">Shopee Scraper</a>
+        <a href="https://apify.com/axtonespace" target="_blank" rel="noopener noreferrer">Apify Store</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2027 AxtoneSpace. Built by Angga Maulana.</span>
+    </div>
+  </footer>
+</body>
+</html>
